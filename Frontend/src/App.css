@@ -1,0 +1,14 @@
+/* AuthPage Styling */
+
+.p-password {
+  display: block;
+}
+
+.p-inputtext {
+  border-width: 2px;
+  width: 100%;
+}
+
+.p-icon-field > .p-input-icon {
+  top: 40%;
+}
